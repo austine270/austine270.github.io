@@ -1,0 +1,85 @@
+/* Professional Clean Portfolio Styling for Miracle Ezeigbo */
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f7f7f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  background: #0a2342;
+  color: #fff;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.8rem;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  opacity: 0.85;
+}
+
+section {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+section h2 {
+  color: #0a2342;
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+  border-left: 4px solid #0a2342;
+  padding-left: 10px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  margin-bottom: 8px;
+  padding-left: 18px;
+  position: relative;
+}
+
+ul li::before {
+  content: "•";
+  color: #0a2342;
+  font-size: 1.3rem;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+a {
+  color: #0a2342;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0a2342;
+  color: #fff;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}
